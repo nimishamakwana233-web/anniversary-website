@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Our Official Day ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+overflow:hidden;
+
+font-family:'Cormorant Garamond',serif;
+
+background:linear-gradient(135deg,#F5ECFF,#FFF9F1,#EAD9FF);
+
+background-size:300% 300%;
+
+animation:bgMove 12s ease infinite;
+
+position:relative;
+
+}
+
+/* Sparkles */
+
+.sparkle{
+
+position:absolute;
+
+width:5px;
+
+height:5px;
+
+background:white;
+
+border-radius:50%;
+
+box-shadow:0 0 12px white;
+
+animation:twinkle 3s infinite;
+
+}
+
+.sparkle:nth-child(1){
+
+top:8%;
+left:12%;
+
+}
+
+.sparkle:nth-child(2){
+
+top:18%;
+left:82%;
+
+}
+
+.sparkle:nth-child(3){
+
+top:78%;
+left:20%;
+
+}
+
+.sparkle:nth-child(4){
+
+top:70%;
+left:88%;
+
+}
+
+.sparkle:nth-child(5){
+
+top:40%;
+left:55%;
+
+}
+
+.sparkle:nth-child(6){
+
+top:58%;
+left:30%;
+
+}
+
+/* Floating Hearts */
+
+.heart{
+
+position:absolute;
+
+color:#D79CFF;
+
+font-size:18px;
+
+animation:heartFloat 10s linear infinite;
+
+opacity:.8;
+
+}
+
+.heart1{
+
+left:15%;
+bottom:-20px;
+
+}
+
+.heart2{
+
+left:75%;
+bottom:-100px;
+
+animation-delay:4s;
+
+}
+
+.card{
+
+width:360px;
+
+background:#FFF8EE;
+
+padding:35px;
+
+border-radius:28px;
+
+position:relative;
+
+text-align:center;
+
+box-shadow:0 18px 40px rgba(0,0,0,.15);
+
+animation:cardFloat 4s ease-in-out infinite;
+
+}
+
+/* Lace Border */
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+top:-12px;
+
+left:-12px;
+
+right:-12px;
+
+bottom:-12px;
+
+border:10px dotted white;
+
+border-radius:35px;
+
+z-index:-1;
+
+}
+
+/* Left Ribbon */
+
+.ribbon-left{
+
+position:absolute;
+
+left:20px;
+
+top:0;
+
+width:10px;
+
+height:100%;
+
+background:#CDA7FF;
+
+border-radius:10px;
+
+}
+
+/* Right Arrow */
+
+.arrow{
+
+position:absolute;
+
+top:20px;
+
+right:20px;
+
+width:60px;
+
+height:60px;
+
+background:#CDA7FF;
+
+border-radius:50%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:28px;
+
+color:white;
+
+cursor:pointer;
+
+box-shadow:0 0 20px rgba(205,167,255,.7);
+
+transition:.3s;
+
+}
+
+.arrow:hover{
+
+transform:scale(1.1);
+
+}
+
+h2{
+
+font-size:30px;
+
+color:#73509D;
+
+margin-top:10px;
+
+}
+
+h1{
+
+font-family:'Great Vibes',cursive;
+
+font-size:64px;
+
+color:#8A5FD2;
+
+margin-bottom:25px;
+
+line-height:70px;
+
+}
+  .calendar{
+
+background:white;
+
+border-radius:18px;
+
+padding:18px;
+
+box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+.month{
+
+font-size:30px;
+
+font-weight:600;
+
+color:#8A5FD2;
+
+margin-bottom:15px;
+
+}
+
+.days{
+
+display:grid;
+
+grid-template-columns:repeat(7,1fr);
+
+gap:8px;
+
+text-align:center;
+
+}
+
+.day-name{
+
+font-weight:bold;
+
+color:#7A5AA6;
+
+padding:5px;
+
+}
+
+.day{
+
+padding:8px;
+
+border-radius:50%;
+
+font-size:18px;
+
+color:#555;
+
+}
+
+.special{
+
+background:#CDA7FF;
+
+color:white;
+
+font-weight:bold;
+
+box-shadow:0 0 18px rgba(205,167,255,.9);
+
+animation:glow 2s infinite;
+
+}
+
+.date{
+
+margin-top:25px;
+
+font-size:28px;
+
+font-weight:bold;
+
+color:#7D59B5;
+
+letter-spacing:3px;
+
+}
+
+@keyframes bgMove{
+
+0%{background-position:0% 50%;}
+
+50%{background-position:100% 50%;}
+
+100%{background-position:0% 50%;}
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.3;
+
+transform:scale(.7);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.8);
+
+}
+
+}
+
+@keyframes cardFloat{
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:translateY(0);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-900px);
+
+opacity:0;
+
+}
+
+}
+
+@keyframes glow{
+
+50%{
+
+transform:scale(1.15);
+
+box-shadow:0 0 28px #CDA7FF;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sparkle"></div>
+<div class="sparkle"></div>
+<div class="sparkle"></div>
+<div class="sparkle"></div>
+<div class="sparkle"></div>
+<div class="sparkle"></div>
+
+<div class="heart heart1">❤️</div>
+<div class="heart heart2">❤️</div>
+
+<div class="card">
+
+<div class="ribbon-left"></div>
+
+<a class="arrow" href="page4.html">➜</a>
+
+<h2>
+
+The Day It Became
+
+</h2>
+
+<h1>
+
+Official ❤️
+
+</h1>
+
+<div class="calendar">
+
+<div class="month">
+
+July 2025
+
+</div>
+
+<div class="days">
+
+<div class="day-name">Su</div>
+<div class="day-name">Mo</div>
+<div class="day-name">Tu</div>
+<div class="day-name">We</div>
+<div class="day-name">Th</div>
+<div class="day-name">Fr</div>
+<div class="day-name">Sa</div>
+
+<div></div>
+<div></div>
+
+<div class="day">1</div>
+<div class="day">2</div>
+<div class="day">3</div>
+<div class="day">4</div>
+<div class="day">5</div>
+
+<div class="day">6</div>
+<div class="day">7</div>
+<div class="day">8</div>
+<div class="day">9</div>
+<div class="day">10</div>
+<div class="day">11</div>
+<div class="day">12</div>
+
+<div class="day special">13 ❤️</div>
+<div class="day">14</div>
+<div class="day">15</div>
+<div class="day">16</div>
+<div class="day">17</div>
+<div class="day">18</div>
+<div class="day">19</div>
+
+<div class="day">20</div>
+<div class="day">21</div>
+<div class="day">22</div>
+<div class="day">23</div>
+<div class="day">24</div>
+<div class="day">25</div>
+<div class="day">26</div>
+
+<div class="day">27</div>
+<div class="day">28</div>
+<div class="day">29</div>
+<div class="day">30</div>
+<div class="day">31</div>
+
+</div>
+
+<div class="date">
+
+13 • 07 • 2025
+
+</div>
+
+</div>
+  </div>
+
+<script>
+
+// Tiny sparkle effect
+
+setInterval(function(){
+
+const s=document.createElement("div");
+
+s.innerHTML="✨";
+
+s.style.position="fixed";
+
+s.style.left=Math.random()*100+"vw";
+
+s.style.top="-20px";
+
+s.style.fontSize=(Math.random()*12+10)+"px";
+
+s.style.opacity=".9";
+
+s.style.pointerEvents="none";
+
+s.style.transition="transform 8s linear, opacity 8s linear";
+
+document.body.appendChild(s);
+
+setTimeout(()=>{
+
+s.style.transform="translateY(110vh)";
+
+s.style.opacity="0";
+
+},100);
+
+setTimeout(()=>{
+
+s.remove();
+
+},8200);
+
+},900);
+
+// Floating hearts
+
+setInterval(function(){
+
+const h=document.createElement("div");
+
+h.innerHTML="💜";
+
+h.style.position="fixed";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.bottom="-30px";
+
+h.style.fontSize=(Math.random()*12+18)+"px";
+
+h.style.pointerEvents="none";
+
+h.style.transition="transform 10s linear, opacity 10s linear";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{
+
+h.style.transform="translateY(-120vh)";
+
+h.style.opacity="0";
+
+},100);
+
+setTimeout(()=>{
+
+h.remove();
+
+},10200);
+
+},2500);
+
+</script>
+
+</body>
+
+</html>
